@@ -230,7 +230,7 @@ Currently strengthening my expertise in:
 **International School — Vietnam National University, Hanoi (VNU-IS)**
 
 - Bachelor's Degree in Management Information Systems
-- GPA: 3.49 / 4.0
+- GPA: 3.53 / 4.0
 - Academic Period: 2022 – 2026
 - Status: Graduated
 
